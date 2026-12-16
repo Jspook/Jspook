@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Siravit (Jackpot) 👋
+# Hi, I'm Siravit (Jack) 👋
 
 <a href="https://github.com/Jspook">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=IT+Undergrad+%40+KMITL;Aspiring+Data+Engineer;Raw+data+%E2%86%92+Clean+models+%E2%86%92+Useful+insight" alt="Typing SVG" />
