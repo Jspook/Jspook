@@ -16,7 +16,7 @@
 
 ### 💫 About Me
 
-I build data pipelines and small systems to learn how data moves: from raw sources, through cleaning and modeling, to something people can actually use.
+I build small systems to learn something new : from raw sources, to something people can actually use.
 
 I got into data because I wanted to help my family's business, and I've stayed because I like clean schemas more than I probably should.
 
