@@ -1,1 +1,15 @@
-# Profile_readme
+# 💫 About Me:
+# Hi, I'm Siravit (Jackpot) 👋<br><br>**IT undergrad @ KMITL · Aspiring Data Engineer · Based in Thailand**<br><br>I build data pipelines and small systems to learn how data moves: from raw sources, through cleaning and modeling, to something people can actually use.<br>I got into data because I wanted to help my family's business, and I've stayed because I like clean schemas more than I probably should.<br><br> 🔧 What I'm working on<br>- **Data Engineering portfolio:** ingestion → transform → serve pipelines with DuckDB / BigQuery<br>- **Coursework this term:** NoSQL, Data Structures & Algorithms, Data Visualization, Fundamentals of Data Science, Optimization<br>- **Looking for:** Data Engineer internship opportunities (2027)<br><br> 📂 Featured projects<br>| Project | What it is |<br>|---|---|<br>| scam-sms-triage | Classifying scam SMS/URLs and modeling the results for analysis |<br>| Personal-Note-WEB | My "Learning Notes" site (Quartz): course notes on Database, Data Engineering, Data Analytics, ISAD, and more |<br><br> 🧰 Tech stack<br>**Working with:** Python · SQL<br>**Familiar with:** Git · HTML/CSS/JavaScript · C · Java<br>**Exploring:** DuckDB · BigQuery · NoSQL<br><br> 📫 Contact<br>- Email: siravit.bc@gmail.com
+
+
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Jspook SB) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Jsp0ok) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siravit.bc@gmail.com) 
+
+# 💻 Tech Stack:
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Jspook&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Jspook&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jspook&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
